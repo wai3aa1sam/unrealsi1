@@ -102,13 +102,6 @@ FursSceneViewExtensionBase::PrePostProcessPass_RenderThread(FRDGBuilder& GraphBu
 }
 
 void
-FursSceneViewExtensionBase::SubscribeToPostProcessingPass(EPostProcessingPass Pass, FAfterPassCallbackDelegateArray& InOutPassCallbacks, bool bIsPassEnabled)
-{
-	Super::SubscribeToPostProcessingPass(Pass, InOutPassCallbacks, bIsPassEnabled);
-
-}
-
-void
 FursSceneViewExtensionBase::PostRenderViewFamily_RenderThread(FRDGBuilder& GraphBuilder, FSceneViewFamily& InViewFamily)
 {
 	Super::PostRenderViewFamily_RenderThread(GraphBuilder, InViewFamily);

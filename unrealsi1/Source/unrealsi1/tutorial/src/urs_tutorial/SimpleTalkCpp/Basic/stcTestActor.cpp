@@ -50,8 +50,8 @@ void AstcTestActor::demoStrFormat()
 	}
 
 	{
-		FString str = FString::Printf(TEXT("FString Printf is unsafe %s"), "Hi!");
-		UE_LOG(LogTemp, Warning, TEXT("%s"), *str);
+		//FString str = FString::Printf(TEXT("FString Printf is unsafe %s"), "Hi!");
+		//UE_LOG(LogTemp, Warning, TEXT("%s"), *str);
 	}
 
 	{

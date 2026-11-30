@@ -35,7 +35,7 @@ void AstcTestPlayerController::Tick(float DeltaSeconds) {
 		GEngine->AddOnScreenDebugMessage(1, 2, FColor::Purple, msg);
 	}*/
 
-	if (auto* p = GetPawn())
+	if (auto p = GetPawn())
 	{
 		// p->AddMovementInput(InputDirection, 1);
 		auto Loc = p->GetActorLocation();

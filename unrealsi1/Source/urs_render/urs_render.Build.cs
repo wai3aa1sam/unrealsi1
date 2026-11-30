@@ -35,7 +35,16 @@ public class urs_render : ModuleRules
             "HeadMountedDisplay",
         });
 
-		PrivateDependencyModuleNames.AddRange(new string[] {  });
+
+        PrivateIncludePaths.AddRange(
+            new string[]
+            {
+                Path.Combine(GetModuleDirectory("Renderer"), "Private"),
+                Path.Combine(GetModuleDirectory("Renderer"), "Internal")
+            }
+        );
+
+        PrivateDependencyModuleNames.AddRange(new string[] {  });
 
         // Uncomment if you are using Slate UI
         // PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });

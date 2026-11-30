@@ -168,15 +168,15 @@ static void DrawUVDisplacementToRenderTarget_RenderThread(
 {
 	check(IsInRenderingThread());
 
-	#if WANTS_DRAW_MESH_EVENTS
-	FString EventName;
-	TextureRenderTargetName.ToString(EventName);
-	SCOPED_DRAW_EVENTF(RHICmdList, SceneCapture, TEXT("LensDistortionDisplacementGeneration %s"), *EventName);
-	#else
-	SCOPED_DRAW_EVENT(RHICmdList, DrawUVDisplacementToRenderTarget_RenderThread);
-	#endif
+	//#if WANTS_DRAW_MESH_EVENTS
+	//FString EventName;
+	//TextureRenderTargetName.ToString(EventName);
+	//SCOPED_DRAW_EVENTF(RHICmdList, SceneCapture, TEXT("LensDistortionDisplacementGeneration %s"), *EventName);
+	//#else
+	//SCOPED_DRAW_EVENT(RHICmdList, DrawUVDisplacementToRenderTarget_RenderThread);
+	//#endif
 
-	FRHITexture2D* RenderTargetTexture = OutTextureRenderTargetResource->GetRenderTargetTexture();
+	const auto& RenderTargetTexture = OutTextureRenderTargetResource->GetRenderTargetTexture();
 
 	RHICmdList.Transition(FRHITransitionInfo(RenderTargetTexture, ERHIAccess::SRVMask, ERHIAccess::RTV));
 
